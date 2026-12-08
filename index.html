@@ -1528,7 +1528,6 @@ document.querySelectorAll('main section[id]').forEach(s => nio.observe(s));
 
 /* ---------- Form prenotazione ---------- */
 const form = document.getElementById('prenForm');
-const success = document.getElementById('success');
 const dateInput = document.getElementById('f-data');
 const today = new Date();
 const iso = today.getFullYear() + '-' + String(today.getMonth()+1).padStart(2,'0') + '-' + String(today.getDate()).padStart(2,'0');
@@ -1561,7 +1560,7 @@ function closeTY(){
 tyPage.querySelectorAll('[data-ty-close]').forEach(b => b.addEventListener('click', closeTY));
 
 /* ---------- Prenotazione via WhatsApp ---------- */
-const WA_NUMBER = '3405567123'; // numero WhatsApp del ristorante
+const WA_NUMBER = '393405567123'; // numero WhatsApp del ristorante (prefisso internazionale incluso, senza +)
 
 function buildWaLink(){
   const nome = document.getElementById('f-nome').value.trim();
