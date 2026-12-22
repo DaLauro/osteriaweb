@@ -155,6 +155,10 @@ h2.stitle{font-size:clamp(2.1rem,5.2vw,3.3rem);margin-top:1.1rem}
 .hero-addr svg{width:14px;height:14px;color:var(--gold)}
 .hero-badge{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.9rem;padding:.6rem 1.2rem;border:1px solid rgba(197,165,90,.45);border-radius:999px;background:rgba(197,165,90,.09);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:var(--gold-light);font-size:.74rem;letter-spacing:.06em}
 .hero-badge svg{width:14px;height:14px;color:var(--gold);flex:none}
+.hero-event{display:inline-flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.55rem;margin-top:1.2rem;padding:.7rem 1.35rem;border:1px solid rgba(197,165,90,.6);border-radius:2px;background:linear-gradient(135deg,rgba(197,165,90,.2),rgba(114,47,55,.35));color:var(--cream);text-decoration:none;font-size:.82rem;letter-spacing:.04em;transition:border-color .35s,background .35s,transform .35s}
+.hero-event b{font-family:var(--serif);font-size:1.05rem;font-weight:700;color:var(--gold-light);letter-spacing:.02em}
+.hero-event .he-cta{font-size:.6rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-light);border-bottom:1px solid rgba(197,165,90,.5)}
+.hero-event:hover{border-color:var(--gold);background:linear-gradient(135deg,rgba(197,165,90,.3),rgba(114,47,55,.45));transform:translateY(-2px)}
 .hero-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-top:2.3rem}
 .scroll-cue{position:absolute;bottom:1.7rem;left:50%;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:.65rem;color:rgba(245,240,232,.55);font-size:.62rem;font-weight:700;letter-spacing:.36em;text-transform:uppercase}
 .scroll-cue::after{content:"";width:1px;height:42px;background:linear-gradient(var(--gold),transparent);animation:cue 1.9s ease-in-out infinite}
@@ -212,6 +216,27 @@ h2.stitle{font-size:clamp(2.1rem,5.2vw,3.3rem);margin-top:1.1rem}
 
 .f-error{display:none;margin:.2rem 0 1.1rem;padding:.8rem 1rem;border-left:3px solid var(--bordeaux);background:rgba(114,47,55,.08);border-radius:2px;font-size:.84rem;font-weight:700;color:var(--bordeaux)}
 .f-error.show{display:block}
+
+/* ---------- Serata del Bollito ---------- */
+.serata{background:radial-gradient(55% 60% at 12% 10%,rgba(197,165,90,.16),transparent 70%),linear-gradient(180deg,var(--cream) 0%,var(--sand) 100%);overflow:hidden}
+.serata-grid{display:grid;gap:2.8rem;align-items:center}
+.serata-poster{position:relative;justify-self:center;width:min(430px,100%);padding:.7rem;background:var(--cream-soft);border:1px solid rgba(197,165,90,.55);box-shadow:0 34px 60px -32px rgba(26,26,26,.55)}
+.serata-poster img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.serata-chip{position:absolute;top:1.5rem;left:1.5rem;z-index:2;padding:.5rem 1rem;background:var(--bordeaux);color:var(--cream);font-size:.62rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;box-shadow:0 12px 24px -12px rgba(26,26,26,.6)}
+.serata-lead{font-family:var(--serif);font-style:italic;font-size:clamp(1.08rem,2.2vw,1.3rem);color:var(--bordeaux);line-height:1.6;margin:1.5rem 0 0;max-width:52ch}
+.serata-menu{list-style:none;margin:1.5rem 0 0;border-top:1px solid rgba(114,47,55,.16);max-width:560px}
+.serata-menu li{display:flex;gap:1.1rem;padding:1.05rem 0;border-bottom:1px solid rgba(114,47,55,.16)}
+.serata-menu .sm-k{flex:none;width:78px;padding-top:.32rem;font-size:.62rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--bordeaux)}
+.serata-menu b{display:block;font-family:var(--serif);font-size:1.18rem;font-weight:600;line-height:1.3;color:var(--ink)}
+.serata-menu div span{display:block;margin-top:.2rem;font-size:.92rem;color:var(--ink-soft)}
+.serata-note{display:flex;gap:.85rem;align-items:flex-start;max-width:560px;margin-top:1.5rem;padding:1rem 1.15rem;border-left:3px solid var(--gold);background:rgba(197,165,90,.14);border-radius:2px}
+.serata-note svg{flex:none;width:20px;height:20px;margin-top:.2rem;color:var(--bordeaux)}
+.serata-note p{font-size:.92rem;color:var(--ink-soft);line-height:1.6}
+.serata-note strong{color:var(--bordeaux)}
+.serata-contact{margin-top:1.9rem;font-family:var(--serif);font-size:clamp(1.15rem,2.4vw,1.45rem);color:var(--ink)}
+.serata-contact a{color:var(--bordeaux);font-weight:700;text-decoration:none;white-space:nowrap;border-bottom:2px solid var(--gold)}
+.serata-contact a:hover{color:var(--bordeaux-dark);border-bottom-color:var(--bordeaux)}
+@media(min-width:900px){.serata-grid{grid-template-columns:.82fr 1.18fr;gap:4rem}}
 
 /* ---------- Reviews ---------- */
 .rev-sec{color:var(--cream);background:radial-gradient(60% 45% at 50% 20%,rgba(197,165,90,.12),transparent 70%),linear-gradient(180deg,var(--bordeaux-deep),#26100f);overflow:hidden}
@@ -554,6 +579,38 @@ body.ty-open .ty-check svg path{animation:draw .7s .45s var(--ease) forwards}
 }
 </script>
 
+<!-- ===== SCHEMA MARKUP: Event (Serata del Bollito) ===== -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Serata del Bollito — Osteria Da Lauro",
+  "description": "Menù della tradizione: tortellini fatti in casa in brodo e bollito misto (cappel del prete, muset, lingua e pita) con purè, salsa verde e cren. Posti limitati: in caso di sold out la serata si replica lunedì 25 gennaio.",
+  "startDate": "2027-01-18",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "image": "https://www.osteriadalauro.it/osteriaweb/assets/serata-bollito.webp",
+  "location": {
+    "@type": "Place",
+    "name": "Osteria Da Lauro",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Calcada, 57",
+      "addressLocality": "Vittorio Veneto",
+      "addressRegion": "Veneto",
+      "postalCode": "31029",
+      "addressCountry": "IT"
+    }
+  },
+  "organizer": {
+    "@type": "Restaurant",
+    "name": "Osteria Da Lauro",
+    "url": "https://www.osteriadalauro.it/osteriaweb/",
+    "telephone": "+393405567123"
+  }
+}
+</script>
+
 </head>
 <body>
 
@@ -570,6 +627,7 @@ body.ty-open .ty-check svg path{animation:draw .7s .45s var(--ease) forwards}
       <ul class="nav-links">
         <li><a href="#chi-siamo">Chi Siamo</a></li>
         <li><a href="#menu">Menù</a></li>
+        <li><a href="#serata">Serata</a></li>
         <li><a href="#dove-siamo">Dove Siamo</a></li>
         <li><a href="#recensioni">Recensioni</a></li>
       </ul>
@@ -585,6 +643,7 @@ body.ty-open .ty-check svg path{animation:draw .7s .45s var(--ease) forwards}
 <div id="mmenu" aria-hidden="true">
   <a class="mlink" style="--i:1" href="#chi-siamo">Chi Siamo</a>
   <a class="mlink" style="--i:2" href="#menu">Menù</a>
+  <a class="mlink" style="--i:3" href="#serata">Serata del Bollito</a>
   <a class="mlink" style="--i:4" href="#dove-siamo">Dove Siamo</a>
   <a class="mlink" style="--i:5" href="#recensioni">Recensioni</a>
   <a class="mlink" style="--i:6" href="#prenota">Prenota</a>
@@ -634,12 +693,50 @@ body.ty-open .ty-check svg path{animation:draw .7s .45s var(--ease) forwards}
         #1 su TripAdvisor a Vittorio Veneto — 4.6 su Google
       </span>
     </div>
+    <div class="anim" style="--ad:.98s">
+      <a class="hero-event" href="#serata" aria-label="Scopri la Serata del Bollito di lunedì 18 gennaio: menù e dettagli">
+        <b>Serata del Bollito</b>
+        <span>Lunedì 18 gennaio · Posti limitati</span>
+        <span class="he-cta">Scopri il menù</span>
+      </a>
+    </div>
     <div class="hero-btns anim" style="--ad:1.05s">
       <a href="#prenota" class="btn btn-gold" aria-label="Prenota un tavolo presso Osteria Da Lauro a Vittorio Veneto">Prenota un Tavolo</a>
       <a href="#menu" class="btn btn-outline" aria-label="Vai al menù digitale di Osteria Da Lauro">Guarda il Menù</a>
     </div>
   </div>
   <div class="scroll-cue">Scorri</div>
+</section>
+
+<!-- ============ SERATA DEL BOLLITO ============ -->
+<section id="serata" class="serata">
+  <div class="wrap serata-grid">
+    <div class="serata-poster reveal">
+      <img src="assets/serata-bollito.webp" alt="Illustrazione della Serata del Bollito all'Osteria Da Lauro: due ospiti a tavola con il bollito misto, i tortellini in brodo, il purè, la salsa verde e il cren" width="864" height="1152" loading="lazy" decoding="async">
+      <span class="serata-chip">Lunedì 18 Gennaio</span>
+    </div>
+    <div>
+      <p class="eyebrow left reveal">Evento Speciale</p>
+      <h2 class="stitle reveal" style="--d:.08s">Serata del Bollito</h2>
+      <svg class="orn left reveal" style="--d:.14s" viewBox="0 0 220 20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1"><path d="M0 10h86M134 10h86"/><rect x="104" y="4" width="12" height="12" transform="rotate(45 110 10)"/><circle cx="95" cy="10" r="1.7" fill="currentColor" stroke="none"/><circle cx="125" cy="10" r="1.7" fill="currentColor" stroke="none"/></g></svg>
+      <p class="serata-lead reveal" style="--d:.2s">Torna una delle serate più attese dell'inverno: lunedì 18 gennaio vi aspettiamo a tavola con il menù della tradizione.</p>
+      <ul class="serata-menu reveal" style="--d:.26s">
+        <li>
+          <span class="sm-k">Primo</span>
+          <div><b>Tortellini fatti in casa in brodo</b></div>
+        </li>
+        <li>
+          <span class="sm-k">Secondo</span>
+          <div><b>Bollito misto</b><span>Cappel del prete, muset, lingua e pita, con purè, salsa verde e cren.</span></div>
+        </li>
+      </ul>
+      <div class="serata-note reveal" style="--d:.32s">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4"/><path d="M12 17h.01"/><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0Z"/></svg>
+        <p><strong>I posti sono limitati.</strong> In caso di sold out in tempi rapidi, replicheremo la serata anche <strong>lunedì 25 gennaio</strong>.</p>
+      </div>
+      <p class="serata-contact reveal" style="--d:.38s">Per info e prenotazioni chiama il <a href="tel:+393405567123" aria-label="Chiama Osteria Da Lauro per informazioni e prenotazioni: +39 340 556 7123">+39 340 556 7123</a></p>
+    </div>
+  </div>
 </section>
 
 <!-- ============ CHI SIAMO ============ -->
